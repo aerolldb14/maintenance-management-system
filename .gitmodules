@@ -1,0 +1,6 @@
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/aerolldb14/maintenance-system-frontend
+[submodule "backend"]
+	path = backend
+	url = https://github.com/aerolldb14/maintenance-system-backend
